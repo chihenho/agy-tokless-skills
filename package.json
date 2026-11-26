@@ -1,0 +1,50 @@
+{
+  "name": "agy-tokless-skills",
+  "version": "0.1.0",
+  "description": "Zero-context off-prompt Antigravity skills for token/cache-cliff auditing and multi-language code skeletons (powered by daoif/tokless, built for agy-skill-router).",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "chihenho",
+  "homepage": "https://github.com/chihenho/agy-tokless-skills#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chihenho/agy-tokless-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chihenho/agy-tokless-skills/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "agent-skills",
+    "skill-vault",
+    "agy-skill-router",
+    "tokless",
+    "token-audit",
+    "code-skeleton"
+  ],
+  "bin": {
+    "agy-tokless-skills": "./install.mjs"
+  },
+  "files": [
+    "skills/",
+    "install.mjs",
+    "sync-upstream.mjs",
+    "UPSTREAM.json",
+    "README.md",
+    "README.zh-CN.md",
+    "INSTALL_FOR_AGENTS.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "install:vault": "node install.mjs --mode vault",
+    "install:skills": "node install.mjs --mode installed",
+    "uninstall": "node install.mjs --uninstall",
+    "sync": "node sync-upstream.mjs",
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
